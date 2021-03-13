@@ -1,7 +1,7 @@
 Castle Thief has many characters.
 
 # Playable Characters
-* Thief
+* [Thief](https://github.com/Pillovvv/Castle-Thief/wiki/Thief)
 * Wizard
 * Alchemist
 
