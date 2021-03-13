@@ -1,4 +1,4 @@
-**Thief **is the first character you can play as in castle thief.
+**Thief** is the first character you can play as in castle thief.
 
 He is the most straightforward character.
 
