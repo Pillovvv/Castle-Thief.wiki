@@ -10,6 +10,6 @@ Castle Thief has many characters.
 * Lock Master
 
 # Shop Keepers
-* Potion Seller
+* [Potion Seller](https://github.com/Pillovvv/Castle-Thief/wiki/Potion-Seller)
 * Fence
 * Blacksmith
